@@ -1,0 +1,61 @@
+@media (max-width: 767px) {
+  .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 10px 20px;
+    position: relative;
+  }
+
+  .contact {
+    order: 1;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+
+  .logo {
+    order: 2;
+    flex-grow: 1;
+    text-align: center;
+  }
+
+  .menu-toggle {
+    order: 3;
+    display: block;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: white;
+  }
+
+  .navbar {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #111;
+    padding: 10px 0;
+    text-align: center;
+    z-index: 1000;
+  }
+
+  .navbar.active {
+    display: flex;
+  }
+
+
+  .product-item{
+    /* width: 100%; */
+  }
+  .information{
+    display: none;
+  }
+  .carousel-img{
+    margin-top: 5px;
+  
+}
